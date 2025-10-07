@@ -48,3 +48,8 @@ En función de tu proyecto personal previamente establecido, deberás implementa
 - ✅ **Subir** todos los proyectos y configuraciones relacionadas con el desarrollo de la aplicación web utilizando Django.
 - ✅ **Mantener** un historial de cambios mediante commits con mensajes descriptivos.
 - ✅ **Incluir** un archivo `README.md` que explique la estructura y funcionamiento de la aplicación desarrollada.
+
+### Claves de Acceso:
+El servidor tiene, por defecto :
+usuario: root
+password: root
